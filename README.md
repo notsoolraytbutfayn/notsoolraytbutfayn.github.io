@@ -1,2 +1,3 @@
-# notsoolraytbutfayn.github.io
-Public pages of our games: privacy policy and terms of use
+# Public pages
+
+Privacy policy and terms of use of our games, served by GitHub Pages. The texts are edited in the game repository (docs/privacy, docs/terms) and copied here.
